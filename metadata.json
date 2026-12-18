@@ -1,0 +1,6 @@
+{
+  "name": "Karst Dusk",
+  "description": "4K Panorama Wallpaper Studio mit Rauszoom-Simulation, Blaue-Stunde-Varianten, Vorher/Nachher-Vergleich und echtem 4K-Export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
